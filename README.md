@@ -2,7 +2,7 @@
 
 # ShortformBlock
 
-ShortformBlock is safari extension intended for removing youtube shorts from users viewport. It is available on iOS, ipadOS and macOS. It has dedicated iOS app and seperate mac app. The old name of the project is shortRemover and that can show up under ios version even on the lates 2.3 build. The extension runs static content.js content script that removes the yt-short video shelf from the dom as well as from the search results. This is an extension meant to hide those elements from the youtube UI but it is not content blocker althought it can be used as such.
+ShortformBlock is safari extension intended for removing youtube shorts from users viewport. It is available on iOS, ipadOS and macOS. It has dedicated iOS app and seperate mac app. The old name of the project is shortRemover and that can show up under ios version even on the lates 2.3 build. The extension runs static content.js content script that removes the yt-short video shelf from the dom as well as from the search results. This is an extension meant to hide those elements from the youtube UI but it is not content blocker althought it can be used as such. Try the app trusted by over 9k users globally.
 
 ## Installation
 
