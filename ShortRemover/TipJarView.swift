@@ -17,7 +17,6 @@ class TipStore: ObservableObject {
     @Published var didTip = false
     @Published var errorMessage: String?
 
-    // ⚠️ Replace with your actual product ID from App Store Connect
     let productID = "shortremover.ShortRemover.tip"
 
     init() {
