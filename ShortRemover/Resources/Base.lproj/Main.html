@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ShortRemover</title>
   <style>
@@ -80,6 +81,8 @@
       flex-shrink: 0;
       margin-top: 1px;
     }
+      
+      
 
     .step-text {
       font-size: 14px;
@@ -87,6 +90,13 @@
       line-height: 1.5;
       font-weight: 300;
     }
+      
+      .link-url,
+      .link-url a {
+        color: white !important;
+        text-decoration: none !important;
+        pointer-events: none;
+      }
 
     .step-text strong {
       color: #f0f0f0;
@@ -159,8 +169,16 @@
         </div>
         <div class="step">
           <div class="step-num">3</div>
-          <div class="step-text">Set permissions to <strong>Allow</strong> for youtube </div>
+          <div class="step-text">Set permissions to <strong>Allow</strong> for <span class="link-url">youtube.com</span> <strong>and</strong> <span class="link-url">m.youtube.com</span> </div>
+      
         </div>
+        
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-text">Open <span class="link-url"> youtube.com </span> in Safari, allow ShortRemover if prompted, and refresh the page and browser if needed.</div>
+      
+        </div>
+        
         <button onclick="webkit.messageHandlers.controller.postMessage('tip')" style="
           margin-top: 32px;
           background: none;
