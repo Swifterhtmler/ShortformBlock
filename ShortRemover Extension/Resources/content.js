@@ -28,6 +28,13 @@ const SELECTORS = [
       'yt-tab-shape[tab-title*="Shorts"]',
       'yt-tab-shape:has(.ytTabShapeTab[aria-label*="Shorts"])',
       
+      // hide youtube community posts
+      
+      'ytm-backstage-post-thread-renderer',
+      'ytd-backstage-post-renderer',
+      'ytd-comment-community-post-renderer',
+      'rich-section-single-column'
+      
       
 ];
 
