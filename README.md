@@ -8,19 +8,7 @@ ShortformBlock is safari extension intended for removing youtube shorts from use
 
 You can install it from the app store for ios or for mac. The app is also open source so it can be cloned by running
 
-```
-
-```
-
-```
-
-```
-
-```
-
-```
-
-`git clone https://github.com/Swifterhtmler/ShortformBlock.git `
+``` git clone https://github.com/Swifterhtmler/ShortformBlock.git ```
 
 ## FAQ
 
