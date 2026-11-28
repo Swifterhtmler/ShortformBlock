@@ -1,6 +1,6 @@
 ![ShortRemover Icon](https://raw.githubusercontent.com/Swifterhtmler/shortRemover/refs/heads/main/AppIcon.appiconset/icon180.png)
 
-# ShortRemover
+# ShortformBlock
 
 ShortformBlock is a Safari extension that removes or hides short-form video sections (such as “Shorts”) to create a more focused browsing experience.
 
