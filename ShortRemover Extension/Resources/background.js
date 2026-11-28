@@ -1,7 +1,5 @@
-browser.runtime.onMessage.addListener((request, sender, sendResponse) => {
-    console.log("Received request: ", request);
-
-    if (request.greeting === "hello")
-        return Promise.resolve({ farewell: "goodbye" });
+// Check if the extension was just installed
+browser.runtime.onInstalled.addListener(() => {
+  browser.storage.local.set({ installDate: Date.now() });
 });
 

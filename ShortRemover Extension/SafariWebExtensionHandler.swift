@@ -1,6 +1,6 @@
 //
 //  SafariWebExtensionHandler.swift
-//  ShortRemover Extension
+//  ShortformBlock Extension
 //
 //  Created by Riku Kuisma on 9.4.2026.
 //

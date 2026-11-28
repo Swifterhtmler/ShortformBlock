@@ -1,6 +1,6 @@
 //
 //  ViewController.swift
-//  ShortRemover
+//  ShortformBlock
 //
 //  Created by Riku Kuisma on 9.4.2026.
 //

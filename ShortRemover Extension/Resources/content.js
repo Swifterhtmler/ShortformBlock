@@ -19,6 +19,9 @@ const SELECTORS = [
       'ytm-pivot-bar-item-renderer:has(a[href="/shorts"])',
       'div.pivot-shorts',
       'ytm-pivot-bar-renderer a[href="/shorts"]',
+      
+      // block community posts
+      'rich-section-single-column'
 ];
 
 let enabled = true;

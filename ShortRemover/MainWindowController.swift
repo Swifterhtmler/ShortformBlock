@@ -10,7 +10,7 @@ final class MainWindowController: NSWindowController {
                               backing: .buffered,
                               defer: false)
         self.init(window: window)
-        window.title = "ShortRemover"
+        window.title = "ShortformBlock"
         window.center()
     }
 

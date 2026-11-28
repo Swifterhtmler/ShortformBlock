@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		247D07B62F8846EB0045CDBC /* ShortRemover Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 247D07B52F8846EB0045CDBC /* ShortRemover Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		247D07B62F8846EB0045CDBC /* ShortformBlock Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 247D07B52F8846EB0045CDBC /* ShortformBlock Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -27,7 +27,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				247D07B62F8846EB0045CDBC /* ShortRemover Extension.appex in Embed Foundation Extensions */,
+				247D07B62F8846EB0045CDBC /* ShortformBlock Extension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -35,17 +35,17 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		247D079B2F8846EA0045CDBC /* ShortRemover.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShortRemover.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		247D07B52F8846EB0045CDBC /* ShortRemover Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "ShortRemover Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		247D079B2F8846EA0045CDBC /* ShortformBlock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShortformBlock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		247D07B52F8846EB0045CDBC /* ShortformBlock Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "ShortformBlock Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		247D07CE2F8846EB0045CDBC /* Exceptions for "ShortRemover Extension" folder in "ShortRemover Extension" target */ = {
+		247D07CE2F8846EB0045CDBC /* Exceptions for "ShortRemover Extension" folder in "ShortformBlock Extension" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 247D07B42F8846EB0045CDBC /* ShortRemover Extension */;
+			target = 247D07B42F8846EB0045CDBC /* ShortformBlock Extension */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -58,7 +58,7 @@
 		247D07B92F8846EB0045CDBC /* ShortRemover Extension */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				247D07CE2F8846EB0045CDBC /* Exceptions for "ShortRemover Extension" folder in "ShortRemover Extension" target */,
+				247D07CE2F8846EB0045CDBC /* Exceptions for "ShortRemover Extension" folder in "ShortformBlock Extension" target */,
 			);
 			explicitFolders = (
 				Resources/_locales,
@@ -99,8 +99,8 @@
 		247D079C2F8846EA0045CDBC /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				247D079B2F8846EA0045CDBC /* ShortRemover.app */,
-				247D07B52F8846EB0045CDBC /* ShortRemover Extension.appex */,
+				247D079B2F8846EA0045CDBC /* ShortformBlock.app */,
+				247D07B52F8846EB0045CDBC /* ShortformBlock Extension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -108,9 +108,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		247D079A2F8846EA0045CDBC /* ShortRemover */ = {
+		247D079A2F8846EA0045CDBC /* ShortformBlock */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 247D07D52F8846EB0045CDBC /* Build configuration list for PBXNativeTarget "ShortRemover" */;
+			buildConfigurationList = 247D07D52F8846EB0045CDBC /* Build configuration list for PBXNativeTarget "ShortformBlock" */;
 			buildPhases = (
 				247D07972F8846EA0045CDBC /* Sources */,
 				247D07982F8846EA0045CDBC /* Frameworks */,
@@ -125,16 +125,16 @@
 			fileSystemSynchronizedGroups = (
 				247D079D2F8846EA0045CDBC /* ShortRemover */,
 			);
-			name = ShortRemover;
+			name = ShortformBlock;
 			packageProductDependencies = (
 			);
 			productName = ShortRemover;
-			productReference = 247D079B2F8846EA0045CDBC /* ShortRemover.app */;
+			productReference = 247D079B2F8846EA0045CDBC /* ShortformBlock.app */;
 			productType = "com.apple.product-type.application";
 		};
-		247D07B42F8846EB0045CDBC /* ShortRemover Extension */ = {
+		247D07B42F8846EB0045CDBC /* ShortformBlock Extension */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 247D07CF2F8846EB0045CDBC /* Build configuration list for PBXNativeTarget "ShortRemover Extension" */;
+			buildConfigurationList = 247D07CF2F8846EB0045CDBC /* Build configuration list for PBXNativeTarget "ShortformBlock Extension" */;
 			buildPhases = (
 				247D07B12F8846EB0045CDBC /* Sources */,
 				247D07B22F8846EB0045CDBC /* Frameworks */,
@@ -147,11 +147,11 @@
 			fileSystemSynchronizedGroups = (
 				247D07B92F8846EB0045CDBC /* ShortRemover Extension */,
 			);
-			name = "ShortRemover Extension";
+			name = "ShortformBlock Extension";
 			packageProductDependencies = (
 			);
 			productName = "ShortRemover Extension";
-			productReference = 247D07B52F8846EB0045CDBC /* ShortRemover Extension.appex */;
+			productReference = 247D07B52F8846EB0045CDBC /* ShortformBlock Extension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
@@ -172,7 +172,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 247D07962F8846EA0045CDBC /* Build configuration list for PBXProject "ShortRemover" */;
+			buildConfigurationList = 247D07962F8846EA0045CDBC /* Build configuration list for PBXProject "ShortformBlock" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -186,8 +186,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				247D079A2F8846EA0045CDBC /* ShortRemover */,
-				247D07B42F8846EB0045CDBC /* ShortRemover Extension */,
+				247D079A2F8846EA0045CDBC /* ShortformBlock */,
+				247D07B42F8846EB0045CDBC /* ShortformBlock Extension */,
 			);
 		};
 /* End PBXProject section */
@@ -229,7 +229,7 @@
 /* Begin PBXTargetDependency section */
 		247D07B82F8846EB0045CDBC /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 247D07B42F8846EB0045CDBC /* ShortRemover Extension */;
+			target = 247D07B42F8846EB0045CDBC /* ShortformBlock Extension */;
 			targetProxy = 247D07B72F8846EB0045CDBC /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -239,7 +239,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 10;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = ZC82Y59CXU;
 				ENABLE_APP_SANDBOX = YES;
@@ -247,7 +247,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "ShortRemover Extension/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "ShortRemover Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = ShortformBlockExtension;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -255,7 +255,7 @@
 					"@executable_path/../../../../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 11.0;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.3;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -275,7 +275,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 10;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = ZC82Y59CXU;
 				ENABLE_APP_SANDBOX = YES;
@@ -283,7 +283,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "ShortRemover Extension/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "ShortRemover Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = ShortformBlockExtension;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -291,7 +291,7 @@
 					"@executable_path/../../../../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 11.0;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.3;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -439,7 +439,7 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 10;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = ZC82Y59CXU;
 				ENABLE_APP_SANDBOX = YES;
@@ -447,7 +447,7 @@
 				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = ShortRemover;
+				INFOPLIST_KEY_CFBundleDisplayName = "ShortformBlock\nWatchFocus\nWatchFocus";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
@@ -456,7 +456,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.3;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -464,7 +464,7 @@
 					WebKit,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = shortremover.ShortRemover;
-				PRODUCT_NAME = ShortRemover;
+				PRODUCT_NAME = ShortformBlock;
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -483,7 +483,7 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 3;
+				CURRENT_PROJECT_VERSION = 10;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_TEAM = ZC82Y59CXU;
 				ENABLE_APP_SANDBOX = YES;
@@ -491,7 +491,7 @@
 				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = ShortRemover;
+				INFOPLIST_KEY_CFBundleDisplayName = "ShortformBlock\nWatchFocus\nWatchFocus";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
@@ -500,7 +500,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.3;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -508,7 +508,7 @@
 					WebKit,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = shortremover.ShortRemover;
-				PRODUCT_NAME = ShortRemover;
+				PRODUCT_NAME = ShortformBlock;
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -522,7 +522,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		247D07962F8846EA0045CDBC /* Build configuration list for PBXProject "ShortRemover" */ = {
+		247D07962F8846EA0045CDBC /* Build configuration list for PBXProject "ShortformBlock" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				247D07D22F8846EB0045CDBC /* Debug */,
@@ -531,7 +531,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		247D07CF2F8846EB0045CDBC /* Build configuration list for PBXNativeTarget "ShortRemover Extension" */ = {
+		247D07CF2F8846EB0045CDBC /* Build configuration list for PBXNativeTarget "ShortformBlock Extension" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				247D07D02F8846EB0045CDBC /* Debug */,
@@ -540,7 +540,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		247D07D52F8846EB0045CDBC /* Build configuration list for PBXNativeTarget "ShortRemover" */ = {
+		247D07D52F8846EB0045CDBC /* Build configuration list for PBXNativeTarget "ShortformBlock" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				247D07D62F8846EB0045CDBC /* Debug */,

@@ -24,3 +24,7 @@ function setState(enabled) {
   status.textContent = enabled ? 'Shorts out of sight' : 'Shorts visible';
 }
 
+
+
+
+

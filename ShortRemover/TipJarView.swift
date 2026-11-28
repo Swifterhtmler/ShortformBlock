@@ -1,6 +1,6 @@
 //
 //  TipJarView.swift
-//  ShortRemover
+//  ShortformBlock
 //
 //  Created by Riku Kuisma on 13.5.2026.
 //
@@ -65,7 +65,7 @@ enum TipJarPresenter {
             backing: .buffered,
             defer: false
         )
-        panel.title = "Support ShortRemover"
+        panel.title = "Support ShortformBlock"
         panel.contentViewController = hosting
         panel.delegate = delegate
         panel.isReleasedWhenClosed = false
@@ -206,7 +206,7 @@ struct TipJarView: View {
                 VStack(spacing: 8) {
                     Text("☕️")
                         .font(.system(size: 44))
-                    Text("Enjoying ShortRemover?")
+                    Text("Enjoying ShortformBlock?")
                         .font(.headline)
                     Text("It's free and always will be. But if it saves you time, a small tip keeps development going.")
                         .font(.subheadline)
